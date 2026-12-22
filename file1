@@ -1,2 +1,7 @@
 Hello from file1
+<<<<<<< HEAD
 port:5001
+=======
+port:5000
+ip:172.20.12.1
+>>>>>>> 26ae1af04f23e90569f5677b8df6166b6f8a9b2b
